@@ -3,7 +3,7 @@
 
 package:
   name: r-igraph
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 38b114f4ebc9b61af6c29a56d72a2329cd08191e4b3612df4f184c519ee60740
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
